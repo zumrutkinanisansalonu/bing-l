@@ -8,7 +8,7 @@
   <meta name="description" content="Bingöl'ün en büyük kına ve nişan salonu. Kına organizasyonu, nişan, söz, kız isteme, mezuniyet, mevlüt ve sünnet için zarif bir mekân.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
   <style>
     :root{--green:#063d32;--dark:#082b25;--gold:#c6a56b;--cream:#f8f5ef;--ink:#14211c;--muted:#77776f;--serif:"Cormorant Garamond",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
@@ -39,9 +39,7 @@
 
   <main>
     <section class="hero" id="anasayfa">
-      <video autoplay muted loop playsinline preload="metadata" poster="1.jpeg">
-        <source src="video.mp4" type="video/mp4">
-      </video>
+      <video id="heroVideo" muted loop playsinline preload="none" poster="1.jpeg" disablepictureinpicture></video>
       <div class="wrap hero-content">
         <div class="eyebrow">Unutulmaz anların adresi</div>
         <h1>En Güzel<br>Anlarınızın <em>Adresi.</em></h1>
@@ -54,26 +52,26 @@
       <div class="wrap">
         <div class="section-top"><div class="eyebrow">Zümrüt’ten kareler</div><h2>Her Detayda Zarafet.</h2><p>Özel günlerinize eşlik eden atmosferimizi keşfedin.</p></div>
         <div class="photos" id="gallery">
-          <figure class="photo p1"><img loading="lazy" src="1.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 1"></figure>
-          <figure class="photo p2"><img loading="lazy" src="2.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 2"></figure>
-          <figure class="photo p3"><img loading="lazy" src="3.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 3"></figure>
-          <figure class="photo p4"><img loading="lazy" src="4.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 4"></figure>
-          <figure class="photo p5"><img loading="lazy" src="5.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 5"></figure>
-          <figure class="photo p6"><img loading="lazy" src="6.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 6"></figure>
-          <figure class="photo p7"><img loading="lazy" src="7.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 7"></figure>
-          <figure class="photo p8"><img loading="lazy" src="8.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 8"></figure>
-          <figure class="photo p9"><img loading="lazy" src="9.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 9"></figure>
-          <figure class="photo p10"><img loading="lazy" src="10.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 10"></figure>
-          <figure class="photo p11"><img loading="lazy" src="11.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 11"></figure>
-          <figure class="photo p12"><img loading="lazy" src="12.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 12"></figure>
-          <figure class="photo p13"><img loading="lazy" src="13.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 13"></figure>
+          <figure class="photo p1"><img loading="lazy" decoding="async" src="1.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 1"></figure>
+          <figure class="photo p2"><img loading="lazy" decoding="async" src="2.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 2"></figure>
+          <figure class="photo p3"><img loading="lazy" decoding="async" src="3.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 3"></figure>
+          <figure class="photo p4"><img loading="lazy" decoding="async" src="4.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 4"></figure>
+          <figure class="photo p5"><img loading="lazy" decoding="async" src="5.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 5"></figure>
+          <figure class="photo p6"><img loading="lazy" decoding="async" src="6.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 6"></figure>
+          <figure class="photo p7"><img loading="lazy" decoding="async" src="7.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 7"></figure>
+          <figure class="photo p8"><img loading="lazy" decoding="async" src="8.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 8"></figure>
+          <figure class="photo p9"><img loading="lazy" decoding="async" src="9.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 9"></figure>
+          <figure class="photo p10"><img loading="lazy" decoding="async" src="10.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 10"></figure>
+          <figure class="photo p11"><img loading="lazy" decoding="async" src="11.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 11"></figure>
+          <figure class="photo p12"><img loading="lazy" decoding="async" src="12.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 12"></figure>
+          <figure class="photo p13"><img loading="lazy" decoding="async" src="13.jpeg" alt="Zümrüt Kına ve Nişan Salonu fotoğraf 13"></figure>
         </div>
       </div>
     </section>
 
     <section class="section about" id="hakkimizda">
       <div class="wrap about-grid">
-        <div class="about-image"><img loading="lazy" src="3.jpeg" alt="Zümrüt Kına ve Nişan Salonu iç mekân"></div>
+        <div class="about-image"><img loading="lazy" decoding="async" src="3.jpeg" alt="Zümrüt Kına ve Nişan Salonu iç mekân"></div>
         <div class="about-copy">
           <div class="eyebrow">Zümrüt Kına ve Nişan Salonu</div>
           <h2>Hayatınızın En Özel Anlarına Ev Sahipliği Yapıyoruz.</h2>
@@ -121,6 +119,25 @@
     if (address) { const a = document.getElementById("addressText"); a.textContent = address; a.hidden = false; }
     if (mapsUrl) { const m = document.getElementById("mapLink"); m.href = mapsUrl; m.hidden = false; }
     document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Hızlı yükleme: video sayfa tamamen yüklendikten sonra başlar; yavaş bağlantıda/tasarruf modunda yüklenmez
+    (function(){
+      const v = document.getElementById("heroVideo");
+      const c = navigator.connection || {};
+      const slow = c.saveData || /(^|-)2g$/.test(c.effectiveType || "");
+      if (slow || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const start = () => {
+        v.muted = true; v.defaultMuted = true; v.setAttribute("muted", ""); v.setAttribute("playsinline", ""); v.setAttribute("webkit-playsinline", "");
+        v.src = "video.mp4"; v.preload = "auto"; v.load();
+        const tryPlay = () => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+        v.addEventListener("canplay", tryPlay, { once: true });
+        // iPhone Düşük Güç Modu vb. otomatik oynatmayı engellerse, ilk dokunuşta tekrar dene
+        ["touchstart", "click", "scroll"].forEach(e => addEventListener(e, () => { if (v.paused) tryPlay(); }, { once: true, passive: true }));
+        v.addEventListener("error", () => { v.removeAttribute("src"); v.load(); });
+      };
+      const go = () => (window.requestIdleCallback ? requestIdleCallback(start, { timeout: 2500 }) : setTimeout(start, 800));
+      document.readyState === "complete" ? go() : addEventListener("load", go);
+    })();
 
     // Lightbox
     const lb = document.getElementById("lb"), lbImg = lb.querySelector("img");
